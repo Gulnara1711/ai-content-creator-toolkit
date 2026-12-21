@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.mp4
+*.mov
+*.m4v
+*.wav
+*.srt
+*.vtt
+media/
+private/
+outputs/
+__pycache__/
+.venv/
+.instagram-agent/
