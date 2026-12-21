@@ -1,0 +1,6 @@
+{
+  "clips": [
+    {"file": "../media/clip1.mp4", "start": 0.5, "end": 3.2},
+    {"file": "../media/clip2.mp4", "start": 1.0, "end": 5.0}
+  ]
+}
